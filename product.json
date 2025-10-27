@@ -1,0 +1,18 @@
+[
+    {
+        "id": "e818817b-d29a-47d3-b816-c73e13d1000f",
+        "name": "Mechanical Keyboard",
+        "description": "Tactile blue switches, backlit.",
+        "price": 85.99,
+        "category": "Electronics",
+        "inStock": true
+    },
+    {
+        "id": "b9213c4a-6d3e-4b8f-8c3b-2e9f0d1b6a8d",
+        "name": "Leather Wallet",
+        "description": "Full-grain leather bifold.",
+        "price": 45.00,
+        "category": "Accessories",
+        "inStock": false
+    }
+]
